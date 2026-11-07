@@ -456,7 +456,7 @@ tcp.dstport==443
 上記2つの条件を同時に指定したい場合には、2つの条件を「&&」でつなげて指定します。
 
 ```
-ip.src=10.0.2.15 && tcp.dstport==443
+ip.src==10.0.2.15 && tcp.dstport==443
 ```
 
 \pagebreak
