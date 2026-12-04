@@ -81,7 +81,7 @@ $ firewall-cmd --get-zones
 block dmz drop external home internal nm-shared public trusted work
 ```
 
-ネットワークの外側としてexternalゾーン、内側としてinternalゾーンを使用することにします。後ほど確認しますが、externalゾーンにはあらかじめIPマスカレードマスカレードが設定されているので、細かい設定をしないでもIPマスカレードを動作させることができます。
+ネットワークの外側としてexternalゾーン、内側としてinternalゾーンを使用することにします。後ほど確認しますが、externalゾーンにはあらかじめIPマスカレードが設定されているので、細かい設定をしないでもIPマスカレードを動作させることができます。
 
 ### 現在のゾーンの状態を確認
 現在のゾーンの状態を確認します。
